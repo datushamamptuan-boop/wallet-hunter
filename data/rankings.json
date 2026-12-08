@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796719247,
+  "generated_at": 1796763460,
   "wallets": [
     {
       "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
@@ -16,19 +16,40 @@
       "data_source": "Helius Enhanced Transactions",
       "trades": [],
       "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 12.2,
+      "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Pump.fun": 3
+        "Pump.fun": 1
       }
     },
     {
-      "address": "86vmo25G4cWcsbTTD2FYN37Da9rq8RBB9CErJ3AMPu9M",
-      "research_score": 42.8,
+      "address": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
+      "research_score": 55.6,
       "transactions_analyzed": 40,
-      "swap_count": 7,
+      "swap_count": 39,
       "buy_events": 0,
-      "sell_events": 2,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Jupiter Swap": 1
+      }
+    },
+    {
+      "address": "6STjaT5ECrqW6PD4hEYmJCZBLpD8iqP8tBrhWXGfYuHi",
+      "research_score": 44.8,
+      "transactions_analyzed": 34,
+      "swap_count": 12,
+      "buy_events": 1,
+      "sell_events": 1,
       "realized_pnl_sol": 0.0,
       "closed_trades": 0,
       "wins": 0,
@@ -37,36 +58,98 @@
       "data_source": "Helius Enhanced Transactions",
       "trades": [
         {
-          "signature": "32X7T5FHhD8o4CyHcouUVQcBLUna1rRkBk2kppZEfuCZeEbSHFxjHMGt3qdCFyvzfdH6NxLP8N6Rt8QPiyxktZ5V",
+          "signature": "13DBp3tcvWHWbdqgQZenc35YYRP1TXnj2iF1d4Rb7V4YypZmF6ctREC3FYLS2NxjH3EDutgMZH1bb75uCsGszrn",
           "side": "SELL",
-          "asset": "5BCA3OUBDCAWRF5WCSHW",
-          "qty": 120000.0,
-          "proceeds": 21.465975,
-          "proceeds_asset": "USDT",
-          "timestamp": 1796434399
+          "asset": "FAPCOIN",
+          "qty": 1284.079593,
+          "proceeds": 0.013136098,
+          "proceeds_asset": "SOL",
+          "timestamp": 1796754029
         },
         {
-          "signature": "2fkxhgcZS63y6adV7UEhwM4CdyhFitAc5KUrqxFuaani2rcKJZ5oahZKJiPYcsTS5nqVYiLFihTFHCPpqDiGAvjY",
-          "side": "SELL",
-          "asset": "WARREN",
-          "qty": 2000.0,
-          "proceeds": 17.540077,
-          "proceeds_asset": "USDT",
-          "timestamp": 1796475435
+          "signature": "2ahiS7a1neuKNjb41HFYmFSeoa8JnJ5rrVgkp2B5SgFESCatySaZFua7PDZjaFDFDmHMHD2C5CneRbVaYDKeqWA",
+          "side": "BUY",
+          "asset": "FAPCOIN",
+          "qty": 105.393065,
+          "cost": 0.00107476,
+          "cost_asset": "SOL",
+          "timestamp": 1796758728
         }
       ],
       "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Raydium CPMM": 1
+        "Jupiter Swap": 1
       }
     },
     {
-      "address": "D8cJRpXaCWVK8c3doDq7Ymoz2XE4WyhFhbgNytWwqptA",
+      "address": "5CEbueQnq1Ym2uSSx2xXds3jQAqT1BDnkA59RZobSPAG",
+      "research_score": 41.2,
+      "transactions_analyzed": 40,
+      "swap_count": 3,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 10.8,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium CPMM": 2
+      }
+    },
+    {
+      "address": "5LX5BWCG9pKKPu1cyne1jMpUexWzYPBn3udTLCZhajEB",
       "research_score": 40.8,
       "transactions_analyzed": 40,
       "swap_count": 2,
+      "buy_events": 1,
+      "sell_events": 1,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [
+        {
+          "signature": "9EH4vr3jf78qe3D3qEuyLbsHLHeb9oRBaqgU7CpAmBDuTfTn31Q4N496kARwwHDdmcJgStgxFVu9jqCdWUtovqt",
+          "side": "SELL",
+          "asset": "DZQBBPFPTEEYGYVCWXXY",
+          "qty": 33332.46036,
+          "proceeds": 0.003024307,
+          "proceeds_asset": "SOL",
+          "timestamp": 1796683944
+        },
+        {
+          "signature": "BJne4CC5C8mR1nVDCF4Dy53FFgZEH55UhERdZYmWD5p69bEFSW1ENHkyiRztVkfRueqd5F647F4Tk6jaQKzuGfU",
+          "side": "BUY",
+          "asset": "TIMMY",
+          "qty": 595.289375,
+          "cost": 0.001526004,
+          "cost_asset": "SOL",
+          "timestamp": 1796758039
+        }
+      ],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 18.8,
+      "protocol_count": 2,
+      "program_activity": {
+        "Pump.fun": 1,
+        "Jupiter Swap": 1
+      }
+    },
+    {
+      "address": "CDRqHM8PkALZ5jRhQ1ikjzegr4LuuWuunxuoWeKNuokK",
+      "research_score": 40.4,
+      "transactions_analyzed": 40,
+      "swap_count": 1,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -84,9 +167,51 @@
       }
     },
     {
-      "address": "GLHQpAtgJSqm2fNNHcrbriz3pTjS1ngwNipsZBv4upou",
+      "address": "4rCKNMQdmBxTvpzhzHKkysSBR5Wr9YsjPUJpuNVP8uPf",
       "research_score": 40.0,
-      "transactions_analyzed": 4,
+      "transactions_analyzed": 40,
+      "swap_count": 0,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Pump.fun": 1
+      }
+    },
+    {
+      "address": "haqq6qnVBCZt97amh9VUFZRFCkD6NJxoYifacCuqqqq",
+      "research_score": 40.0,
+      "transactions_analyzed": 40,
+      "swap_count": 0,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Pump.fun": 1
+      }
+    },
+    {
+      "address": "AQEYbVHPsLhauo6vJf2DZVoJ389cFdKjQ7o1ZGLx34gG",
+      "research_score": 40.0,
+      "transactions_analyzed": 40,
       "swap_count": 0,
       "buy_events": 0,
       "sell_events": 0,
@@ -105,7 +230,7 @@
       }
     },
     {
-      "address": "4ywiX8GRfbDB2NxRXQV1P3v71KgtV5xjp4qX7wy9HQ8k",
+      "address": "GUPApedqssqCT5QjNM6dGgGDiiiVWLffz9dKbAhiYMSq",
       "research_score": 40.0,
       "transactions_analyzed": 40,
       "swap_count": 0,
@@ -122,49 +247,7 @@
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Raydium CPMM": 1
-      }
-    },
-    {
-      "address": "2o5qYLLtWA3oYCXiaqDf8ounZoD3r9DaDXpkR85bJM34",
-      "research_score": 40.0,
-      "transactions_analyzed": 40,
-      "swap_count": 0,
-      "buy_events": 0,
-      "sell_events": 0,
-      "realized_pnl_sol": 0.0,
-      "closed_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": null,
-      "data_source": "Helius Enhanced Transactions",
-      "trades": [],
-      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 9.4,
-      "protocol_count": 1,
-      "program_activity": {
-        "Raydium CPMM": 1
-      }
-    },
-    {
-      "address": "EbCMCU6d45qW3NcL7a43H1GWDWSkvGbXep3RHA9uc8R3",
-      "research_score": 40.0,
-      "transactions_analyzed": 40,
-      "swap_count": 0,
-      "buy_events": 0,
-      "sell_events": 0,
-      "realized_pnl_sol": 0.0,
-      "closed_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": null,
-      "data_source": "Helius Enhanced Transactions",
-      "trades": [],
-      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 9.4,
-      "protocol_count": 1,
-      "program_activity": {
-        "Raydium CPMM": 1
+        "Raydium AMM v4": 1
       }
     }
   ]
