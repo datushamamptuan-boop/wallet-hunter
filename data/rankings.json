@@ -1,6 +1,64 @@
 {
-  "generated_at": 1798083928,
+  "generated_at": 1798109962,
   "wallets": [
+    {
+      "address": "BwBc1vfCCde6m7TQihRjDYppumMKo12ipbKaRM3VsoZW",
+      "research_score": 68.7,
+      "transactions_analyzed": 40,
+      "swap_count": 28,
+      "buy_events": 2,
+      "sell_events": 2,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate": 100.0,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [
+        {
+          "signature": "4NAHVcmWt6S6rYSvxaxLdAdHzzhzTq576hcJHMcUtD7zPQr4D9uHmo6scJqm22EdTKB23ViyN83PhcuPN7WD7iLn",
+          "side": "BUY",
+          "asset": "AHHYZMOTUNJJFEWJXJTB",
+          "qty": 6710810.376806,
+          "cost": 1.0,
+          "cost_asset": "USDC",
+          "timestamp": 1798105525
+        },
+        {
+          "signature": "3XRBDQUxJV7xYXc7145VFXGd4a2PwCjdPs38K2E4nNRptXFENYVzbHfQDPBZBX9Sr7HLkbZtUGqjYCQmTAWA28zE",
+          "side": "SELL",
+          "asset": "AHHYZMOTUNJJFEWJXJTB",
+          "qty": 6710810.376806,
+          "proceeds": 100.215,
+          "proceeds_asset": "USDC",
+          "timestamp": 1798105534
+        },
+        {
+          "signature": "WReYXMXhhy2NLaHtSBQGGTkExFFdyrBjQATAGrz8AqbUzKjZ75VTi72s7EF5FipSteHWVxvkbNJhTKTwQVjHLga",
+          "side": "BUY",
+          "asset": "AHHYZMOTUNJJFEWJXJTB",
+          "qty": 9309609.276371,
+          "cost": 1.5,
+          "cost_asset": "USDC",
+          "timestamp": 1798105585
+        },
+        {
+          "signature": "Mjs4FFCo8Qzi5ArtP1PHLQH7ddT9VanczqpN1kdMR91ENg3H39FT5AgjAvCsYmidEKfdxWQGtK8Vk8WT8vBaFLS",
+          "side": "SELL",
+          "asset": "AHHYZMOTUNJJFEWJXJTB",
+          "qty": 9309609.276371,
+          "proceeds": 105.8306,
+          "proceeds_asset": "USDC",
+          "timestamp": 1798105606
+        }
+      ],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium AMM v4": 1
+      }
+    },
     {
       "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
       "research_score": 56.0,
@@ -16,309 +74,17 @@
       "data_source": "Helius Enhanced Transactions",
       "trades": [],
       "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 10.8,
+      "discovery_score": 13.6,
       "protocol_count": 1,
       "program_activity": {
-        "Pump.fun": 2
+        "Pump.fun": 4
       }
     },
     {
-      "address": "5BhFR56DDwnrwytFDPSMNxbrvPCCRAfQwY4WgQr1Y6Qg",
-      "research_score": 48.9,
+      "address": "7oxenfgCg7vwcJwFGaFqacxiUAYDcn4m9KgRLFCBUgwt",
+      "research_score": 56.0,
       "transactions_analyzed": 40,
-      "swap_count": 31,
-      "buy_events": 13,
-      "sell_events": 17,
-      "realized_pnl_sol": 0.0,
-      "closed_trades": 15,
-      "wins": 6,
-      "losses": 9,
-      "win_rate": 40.0,
-      "data_source": "Helius Enhanced Transactions",
-      "trades": [
-        {
-          "signature": "Uth4PR3uBMgsyei3X8DoWT3XB4yBj1eGCb4UhhLuKtUEgQW7pWrxjwGCJn4qmSad79g7SJ2tgLvbYTpuQB1Cjwe",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 26.33092,
-          "proceeds": 0.000852,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791050342
-        },
-        {
-          "signature": "2uSX4Pw4EaMgQYJt7aYUjMu7yUr4iGFmk5iQaxSNAU7WvhXxCbqLRQgTiz718HG9AxUCQsiEKbTJgqs9yxEBVZS6",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 31.555499,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791120881
-        },
-        {
-          "signature": "5St8ncBbm75VnaQdHgcJdHtF1ynWwE7toUVVpjUHU9cnVJ1zyLQ1LdGUawRTXySkK2C3cahuKYNCYRQxMyMFaN7u",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 23.9317,
-          "proceeds": 0.000745,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791191325
-        },
-        {
-          "signature": "33f9b8xEVPe9ZWqnhD3b764QMXjEv3dnoDt9MsiVczz4MsSKwrasxtzu6rxZWP9DhqRGMAuiu6kp8fhYZZWkbRaM",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 31.178439,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791261728
-        },
-        {
-          "signature": "3SUSnKrjEj2WbrxE3BJcyqmv7fVKfPTa2qajRhfizfGM1Rw9sGXEgVpzjsNz5DxrQNHmUQo5hBxVbo7VusEgozWj",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 27.03051,
-          "proceeds": 0.000852,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791332268
-        },
-        {
-          "signature": "KD1F4Q8CbpNiYmDKfG4GbsxfQo9QN3gx3XPCAvrVgvs9XmPo1sNJFxBgUQmqRZAbSMvTA88ai1SuzvXuWpFk3C9",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 31.712938,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791402763
-        },
-        {
-          "signature": "i6UpdFanrRAYaEx1iawYbxGA42BAvgZfmZLuqtNZzBrW3MniVxx8C3d5VxGMoTBc5cZXJqJfUEj4fJj2VUBtRWV",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 21.66054,
-          "proceeds": 0.000658,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791473210
-        },
-        {
-          "signature": "3nttviuyUQ7xfh9rFPC2EAURqgv8y9boyzTQHjs24dA1WFfcQK1SPwcpWvcjcoPenXFrA46ZMdJgToT2fXJFT9kR",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 32.012294,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791543617
-        },
-        {
-          "signature": "2PkRcNTjuXao3eKY8mKUtvFkdhnzY9r5AeB8jPXEi1rSghCuQQKmbhi68gYMeV3zzX72y6sPFfpiZJcbLkCZ6D7R",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 23.72932,
-          "proceeds": 0.000848,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791624249
-        },
-        {
-          "signature": "4BTYjaF5fawUHsB57dKeb6Bx419oeTafAFx6Xnab73xwfjapfES1FbMMK59bzraXK5bfXcHufbstcWSmmUrDhSYS",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.912327,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791694789
-        },
-        {
-          "signature": "2thEKfYshWFouBi2mqgWGPr7gPHMWF4eTGgKkQLRceHEBQb3ubBV4a2gbCcLr7hdu9vuvsqgvGterkXZvhurRpCV",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 20.32382,
-          "proceeds": 0.000731,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791765234
-        },
-        {
-          "signature": "5Dk7MxnzdJP8ffMn16rV7ySjiekQjEc6EaXsJMr24gUVTXwWevBtqxWvnyjd1etqvqKyzVzpFVqnNa1st8pRNeLb",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.605505,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791835727
-        },
-        {
-          "signature": "5jjyDj7aGXkGySHzGGwUrNWz96g9eczAhhj793xS58rzgeGETQAHhqeTEdJJLWM9mmrehDjn8q3QQhMMr3yB92PD",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 22.03708,
-          "proceeds": 0.000748,
-          "proceeds_asset": "USDC",
-          "timestamp": 1791906163
-        },
-        {
-          "signature": "zP392iMQrvCTqzW95qRkYEDK4DKTU62KCkasko1aBLazCB2D24KnxMGWAUnsAjfveQN8GtjSnSUY4E71axK2ZjV",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 29.085827,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1791976650
-        },
-        {
-          "signature": "4AGsgWK2owZSYbPd6Qj3i8KEqiEhw4r7UhahPfRMax7Pk5AL8fpzKUkfmDSJWtAKaoXVrjPGaxBEMJNYo8Be4gWq",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 29.0391,
-          "proceeds": 0.000991,
-          "proceeds_asset": "USDC",
-          "timestamp": 1792047121
-        },
-        {
-          "signature": "4d2EATuWL7viB8EjgjyWng7aWVHc3GR4fF2ZaCA1xNyMY12z8oXYuidrFrdZnhY3Qed9Fypk8uCNqFuLSmvPS4ti",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.864882,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792117483
-        },
-        {
-          "signature": "3Za2KDM57jdvMKbBooAtHpHucyTHs2ibgUCHfGymDRdci7SbRdEwyoipn3Wixd33tducc1NZ5xrruQBHJDB4ZANK",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.998731,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792258194
-        },
-        {
-          "signature": "5vQrdnfwShFFXnBRCwEbZEErh6ZfDBRGXgikAVRrXn8RG328cdmTxjxfuDpiUp4imSUXYHhnaS5E7ikbMUBef758",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 27.00803,
-          "proceeds": 0.000937,
-          "proceeds_asset": "USDC",
-          "timestamp": 1792328599
-        },
-        {
-          "signature": "4vV6tcUnVnoUab6m8XwMY72A6siCH3kaRi89pG717erwEZiYTr9bkWFtiikm8VdujLmNpn59RxdLjMTEgkmovfyP",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 29.149056,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792398988
-        },
-        {
-          "signature": "2cBwrbyYfYcjb9YknYWhCQTqjCfK4EmJeWAXNWyHk4ybynysmmcF3CH8VMNUKStqTBA4UTHKRLwU9kcqfciPwZV7",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.596972,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792471509
-        },
-        {
-          "signature": "3JRG2Xzb7XRaeK1s8uHW8CGscxHs5KBLoFGzxXxQnH5ca3Pz9LffhQ3bNiF5LwyjyVpNYd55aZfALsqMCWCatxtF",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 25.43795,
-          "proceeds": 0.000876,
-          "proceeds_asset": "USDC",
-          "timestamp": 1792541838
-        },
-        {
-          "signature": "4WkZfcGQ2kMEo2Ynag47CjK8puxUsSTANhKbyrRUwGRKBfXau1B6DMDCm6bPPWHpkFghyYouVfAfArTrLrnjcS3N",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 29.139243,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792612206
-        },
-        {
-          "signature": "3dPV7fhqAikZYNZmueh7JLcH39DAdSbmi7WDxkAQRMnu8SRqusJJRN7i6ogo8M7m4hxvwWk6VVsbsqeA5oUJsi9z",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 24.62374,
-          "proceeds": 0.000858,
-          "proceeds_asset": "USDC",
-          "timestamp": 1792725587
-        },
-        {
-          "signature": "4orjBbqxDn6TDRessS3NoAFTA6rZgwZDhn4GwB97zU5fa6nh4VHWbc3THCkAJGmHKZDik9D2toRZxkNwLkXTiNgt",
-          "side": "BUY",
-          "asset": "SKIPP",
-          "qty": 28.822727,
-          "cost": 0.001,
-          "cost_asset": "USDC",
-          "timestamp": 1792795939
-        },
-        {
-          "signature": "2oHyPawdbNXpBEqs3XZGEjxzz6yNahDxsKdzS7XAzdEW19wFaWcwUYeekZrFVj9odRhbeyqA8jbhha9hdigKt9r",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 24.11223,
-          "proceeds": 0.000826,
-          "proceeds_asset": "USDC",
-          "timestamp": 1792866363
-        },
-        {
-          "signature": "R5ztJwSE8wZthkt3LYgLyyK2UpTnqk3RRNqwme8yG47MTgytCV4Q1vj2pVTi7D4VmwsFRs89ZfPh5TzyAETjNxF",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 25.50644,
-          "proceeds": 0.000878,
-          "proceeds_asset": "USDC",
-          "timestamp": 1793148030
-        },
-        {
-          "signature": "4xoRR3eLDAutBi4BTcK2W6bBtw3k3q9Z1ELcS2h9G4UQqofrZEQMVWyAMvkpDWjNK2ZNQZTU15kJUudTxkTmvpT8",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 25.98873,
-          "proceeds": 0.000788,
-          "proceeds_asset": "USDC",
-          "timestamp": 1793429468
-        },
-        {
-          "signature": "4DkdgBSDXxicXqaZgQMufomXTpL75UzFaCexCPy8PSfqNjDwCvkAhkrk6VQgHojziRiBWYquofD3M5FsBnHGdsKV",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 20.57207,
-          "proceeds": 0.000607,
-          "proceeds_asset": "USDC",
-          "timestamp": 1793710860
-        },
-        {
-          "signature": "2prRBL6yRkND98zFN7d3eqEhB9S4kQcxFQvJn7SM2cHTSyhmie5MULhErhwyXvxdKqWRQsaMP7vK4dBupxqxgqRB",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 26.35103,
-          "proceeds": 0.000776,
-          "proceeds_asset": "USDC",
-          "timestamp": 1793992306
-        },
-        {
-          "signature": "3jHTdHYnHwZG2FwoXwwHyFoSB4PKpUsZE7FGeraEgPzWFGGzbP4gFTAyqaGNNo7q6hL9PKkYNWJYkMC2Ss5HN8Kn",
-          "side": "SELL",
-          "asset": "SKIPP",
-          "qty": 173.76185,
-          "proceeds": 9.1946e-05,
-          "proceeds_asset": "SOL",
-          "timestamp": 1794329878
-        }
-      ],
-      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 9.4,
-      "protocol_count": 1,
-      "program_activity": {
-        "Jupiter Swap": 1
-      }
-    },
-    {
-      "address": "J3MkS8h6LFocCt3UeaMCfWAroyvpinTNTq9UB1y1kUR9",
-      "research_score": 40.8,
-      "transactions_analyzed": 4,
-      "swap_count": 2,
+      "swap_count": 40,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -332,14 +98,295 @@
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
+        "Jupiter Swap": 1
+      }
+    },
+    {
+      "address": "ESuvjvsQtjuxC4XGsDeMhx8Wp5yjQcCFGncGhupcJbg8",
+      "research_score": 56.0,
+      "transactions_analyzed": 40,
+      "swap_count": 40,
+      "buy_events": 0,
+      "sell_events": 6,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [
+        {
+          "signature": "37Mj1gHnkLc2XFzwkA4EnWyJiSJuuF6iy87cjmuFBCeHL5XivCTQdbfUgW7kpY9aAQQhrSR8ukzuaV8EzeBsRaxH",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 0.922955,
+          "proceeds": 0.019700024,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798103440
+        },
+        {
+          "signature": "4r5qWzfWkBckCtnPXVmynVc59gHfz29qBLrVVH1Prczp2DpArVANAvntc6jZhMWbBg59q4qu5Y8JpzQCuWpuiuBn",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 0.461704,
+          "proceeds": 0.009854809,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798103440
+        },
+        {
+          "signature": "4TsyHaRvP4g2wNgkb1WsiXKawyGuRtUXMscxFd9MaaZnRJZ6riRSW3qPgyN3T6sb5TX1oD4XqvgDDbu56DEemUe3",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 0.354285,
+          "proceeds": 0.00756199,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798103440
+        },
+        {
+          "signature": "3QMKNGm6kFRwcQGMVwfvDbkou1Jc3XuSF6z6YpHrRjx8nsM71wozTo5b1W3MxKyHvP5Qy916QzHYzBMiyQEpYURi",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 0.959942,
+          "proceeds": 0.020572155,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798104566
+        },
+        {
+          "signature": "3dekFBi7y9fgfrJDs9pr4EQ7JHKMph9tZRcV8Cz2yq648yGL45CzVdW8GbyznBSSA7qD8D3wS818BzxGwBTxcE7h",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 6.155378,
+          "proceeds": 0.132480751,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798104805
+        },
+        {
+          "signature": "32qASVgbSw2bwVzRUsu443FVewK2mqrc1KbPH2hNaBVWm9AxHTDCLf2ZSDHQsCa9EkZo5SiPn75CtywcgDHhmvax",
+          "side": "SELL",
+          "asset": "4K3DYJZVZP8EMZWUXBBC",
+          "qty": 0.286553,
+          "proceeds": 0.006173226,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798104807
+        }
+      ],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
         "Raydium AMM v4": 1
       }
     },
     {
-      "address": "BaAyx5cQAeLYmjkg5LwiNpZMkbyb5pjwvw1HHf4QhXuY",
-      "research_score": 40.0,
+      "address": "9a595i2rctUaXFCnKm8nPEkDjpiwwPC9oTsmoXaHuKXE",
+      "research_score": 56.0,
       "transactions_analyzed": 40,
-      "swap_count": 0,
+      "swap_count": 40,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium CPMM": 1
+      }
+    },
+    {
+      "address": "JBc88muD95d261YGTw2qPdQraeKSneD7dBuyC8saLLn",
+      "research_score": 54.4,
+      "transactions_analyzed": 40,
+      "swap_count": 36,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium CPMM": 1
+      }
+    },
+    {
+      "address": "5g1mPDQMYUc7ic4DwaSGHkvgdykbFZsjiswR8eKfdn8E",
+      "research_score": 51.6,
+      "transactions_analyzed": 40,
+      "swap_count": 29,
+      "buy_events": 1,
+      "sell_events": 10,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [
+        {
+          "signature": "QXqvGU3iVr5RvARjciP7bSF3qAzVpHm5dAcG8HL1KrV5tg5SzBryLd9egCKnEDddewC8P5K72yYx13RDFZQKk24",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 34265.848343,
+          "proceeds": 4.911513011,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109770
+        },
+        {
+          "signature": "4wXCzqdWejHNptNTBaYRnNr4REftn89yEKiCuFx2yeNXoWkc7U8vqDziuZCs96sq4Wqxo1Hms178KDEBAyzvxiZ4",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 34719.183057,
+          "proceeds": 4.97223732,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109771
+        },
+        {
+          "signature": "CQTQHidXX8fVspoAELMM2WiXkRtqrytgnaMXCk1gAKDBrrqzo6d3ZicGzenpenpU7GQVdJJ6aT8NCbUVEDbA4Uz",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 34735.09836,
+          "proceeds": 4.961967286,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109771
+        },
+        {
+          "signature": "3CKf7qtYcPXRXQ1ivVaqS2Wf2ndT3xqRF3upMBxK6fqbTYCeP71PVXyDNJeWSTqiXotCT6GcPsmkibKV5Goxk9FK",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 34869.468105,
+          "proceeds": 4.965323014,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109772
+        },
+        {
+          "signature": "52tLdL4WjyM4MDukrXbSi7VmTDPYQSE1ZHGaaRpYFuS8sZCHuQ8Fnn6P4xhTkyxWvbXAoYVfwmmgxxjZJaihwcDD",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 34875.374184,
+          "proceeds": 4.967610722,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109787
+        },
+        {
+          "signature": "3urseV8mxEhEdaMsvkk5c3xsCcPpB8xVJriaZoDHLk2DnwLWkUwFUSgrKJndBiPm1W8xkxgnLuAfEhDNRnxHkAVH",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 174673.865028,
+          "proceeds": 24.80306799,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109833
+        },
+        {
+          "signature": "5XSzn7UAbhzAeY34EsPGxazbStTxDB8XUSbM4qehLqppuqeagPNugzFiA2hmAcXFwwvoEsrFVJKsREjboCpWd1oG",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 35173.889602,
+          "proceeds": 4.979012204,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109833
+        },
+        {
+          "signature": "6AMjaMLQQRdgxVbRD84YHUrvY8e3w3tTYoVhBHYxZT6YnEzJXxkK5zzj94hHqPYepiQDM26FkRtMMvKnSqKwrbY",
+          "side": "SELL",
+          "asset": "PUMPCMXQMFRSAKQ5R49W",
+          "qty": 133625.885786,
+          "proceeds": 6.621776406,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109853
+        },
+        {
+          "signature": "4s3vrMX5zUU1kMd47HMBJ1XrxFmKiy3ufDND2C4xTJxAqZsZzCpZM7WSYw53Pn3mEYqfsSQ5QRvrsKnsAB16PLah",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 35138.171029,
+          "proceeds": 4.964444263,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109908
+        },
+        {
+          "signature": "2j4eCRFHbs1tHoXCHCxAs6uATBGF6MwWyNJ9sGHf9usYMPSrdgp5yREtai456Bq243ACkqD7B8WicifXAFvS4Ja7",
+          "side": "SELL",
+          "asset": "GRIFFAIN",
+          "qty": 205832.15894,
+          "proceeds": 28.946262065,
+          "proceeds_asset": "SOL",
+          "timestamp": 1798109912
+        },
+        {
+          "signature": "4SXSwhT6x3DPCBZBoTJKgHLntGZ4rgeXpCZZmMcKP5UEzWG4EvBXcLv4xCrJV7TFSqPgxrCvNH6htct6fpfVsZBw",
+          "side": "BUY",
+          "asset": "GRIFFAIN",
+          "qty": 35222.166913,
+          "cost": 4.970458474,
+          "cost_asset": "SOL",
+          "timestamp": 1798109955
+        }
+      ],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium AMM v4": 1
+      }
+    },
+    {
+      "address": "DADDyLEuVJtPACD5LcVGY46BMUvTGVNAUoKHox7Je2Ev",
+      "research_score": 47.6,
+      "transactions_analyzed": 40,
+      "swap_count": 19,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Jupiter Swap": 1
+      }
+    },
+    {
+      "address": "5oDLqaS6Y5giESVNJaGHM8kmGvhkyyXXfbbwzhSFdMPZ",
+      "research_score": 46.0,
+      "transactions_analyzed": 40,
+      "swap_count": 15,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium CPMM": 1
+      }
+    },
+    {
+      "address": "GG5ATPW7bxGm5y4aGa2uWWZV1JvjETiM2Rabc2fT8Y7f",
+      "research_score": 40.4,
+      "transactions_analyzed": 40,
+      "swap_count": 1,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -357,9 +404,51 @@
       }
     },
     {
-      "address": "B14hA9c1AT89q9467mQw95mCWMjWBx7a849CSb9WEh6J",
+      "address": "HaPPYBZ2VZbyMu7SZfUPumGffeJ6hFMSbiovrBMcdJLf",
       "research_score": 40.0,
       "transactions_analyzed": 40,
+      "swap_count": 0,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium AMM v4": 1
+      }
+    },
+    {
+      "address": "HYe4vSaEGqQKnDrxWDrk3o5H2gznv7qtij5G6NNG8WHd",
+      "research_score": 40.0,
+      "transactions_analyzed": 40,
+      "swap_count": 0,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 9.4,
+      "protocol_count": 1,
+      "program_activity": {
+        "Raydium AMM v4": 1
+      }
+    },
+    {
+      "address": "33vJqtY24ZimqC646XPKzxrUwDbeL2mcdexy4HBH5MCS",
+      "research_score": 40.0,
+      "transactions_analyzed": 4,
       "swap_count": 0,
       "buy_events": 0,
       "sell_events": 0,
@@ -378,28 +467,7 @@
       }
     },
     {
-      "address": "ursz96n2GSanntbtfcXsRWGFEk5YgZ2LFDaQjW9Gven",
-      "research_score": 40.0,
-      "transactions_analyzed": 40,
-      "swap_count": 0,
-      "buy_events": 0,
-      "sell_events": 0,
-      "realized_pnl_sol": 0.0,
-      "closed_trades": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": null,
-      "data_source": "Helius Enhanced Transactions",
-      "trades": [],
-      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 9.4,
-      "protocol_count": 1,
-      "program_activity": {
-        "Raydium CPMM": 1
-      }
-    },
-    {
-      "address": "DCACyJiYFmKqqVZha3C1fYfcgPppitJBW7jBj7BtxXYQ",
+      "address": "3zADo6Mtd5w8aYvqZWFUtmBsft77fsrHhadpSTr7mozV",
       "research_score": 40.0,
       "transactions_analyzed": 40,
       "swap_count": 0,
