@@ -1,11 +1,32 @@
 {
-  "generated_at": 1798437726,
+  "generated_at": 1798474822,
   "wallets": [
     {
-      "address": "HZBmjtgG8MDownvB9wTLTRN2stjozUBwDaBUhUpybvrm",
-      "research_score": 51.6,
+      "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
+      "research_score": 56.0,
       "transactions_analyzed": 40,
-      "swap_count": 29,
+      "swap_count": 40,
+      "buy_events": 0,
+      "sell_events": 0,
+      "realized_pnl_sol": 0.0,
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "data_source": "Helius Enhanced Transactions",
+      "trades": [],
+      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
+      "discovery_score": 10.8,
+      "protocol_count": 1,
+      "program_activity": {
+        "Pump.fun": 2
+      }
+    },
+    {
+      "address": "8zkgFGVZrDLieViwqiXFCydSX6WL5hsxmUu55yBdsNsZ",
+      "research_score": 50.0,
+      "transactions_analyzed": 40,
+      "swap_count": 25,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -19,126 +40,14 @@
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Raydium AMM v4": 1
+        "Raydium CPMM": 1
       }
     },
     {
-      "address": "2o5WknxVWwn858UudYwWUczqtMc4TRrd5PBM4N5WUGs4",
-      "research_score": 48.2,
+      "address": "5PKSLT7omEVT6Wn3mQMA51g9HDk6W32jnXQpbA9jdCAN",
+      "research_score": 40.0,
       "transactions_analyzed": 40,
-      "swap_count": 15,
-      "buy_events": 5,
-      "sell_events": 5,
-      "realized_pnl_sol": 0.499618,
-      "closed_trades": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "data_source": "Helius Enhanced Transactions",
-      "trades": [
-        {
-          "signature": "5yWQnzRwa4yAZu6KHdJW8vGPatDobdzqKpugQAVo9GhBjWzzFLKsmg2sXD4EpRAUKvX5nWPpyxMPumzRMaSHJNGg",
-          "side": "SELL",
-          "asset": "GQVANALKQWGUZQ5CFVSS",
-          "qty": 5597597.945266,
-          "proceeds": 0.420286397,
-          "proceeds_asset": "SOL",
-          "timestamp": 1798417900
-        },
-        {
-          "signature": "4aGjSX1Vn8W7KYnDsKg8dLLXGtehWKfZKpmX9ZqHp5M4igxnaAmw7FHWgvRwcBA7tt4T4qpGmoRsnzFDWDFuWgj3",
-          "side": "SELL",
-          "asset": "4AXR3ZPW9FACELMQRGHO",
-          "qty": 2021810.860387,
-          "proceeds": 0.402730246,
-          "proceeds_asset": "SOL",
-          "timestamp": 1798419080
-        },
-        {
-          "signature": "66R2fhfAWZqWCofapwkobPvjXVs2o8fFHXbDPJppRq5tuKEgukA2CfWFg5DffxXDSYPp7aTXFan4nfxxxyvPkTMe",
-          "side": "BUY",
-          "asset": "FSZ1LHGYGRBVFQ71IKOH",
-          "qty": 1681226.453757,
-          "cost": 0.398355315,
-          "cost_asset": "SOL",
-          "timestamp": 1798419117
-        },
-        {
-          "signature": "64CjcvK23oxXr5YSQSq97PkvaFCh74ch455Hdf1SCLzpfwrUBkqmpC9P6yfjDC8qPiFW4M1vTAdHtx42meUxkkHE",
-          "side": "BUY",
-          "asset": "COMMITD",
-          "qty": 1094098.176513,
-          "cost": 0.223237474,
-          "cost_asset": "SOL",
-          "timestamp": 1798422021
-        },
-        {
-          "signature": "3bobLyiF8EzpNryTJLigvhzaA7j25yd22xV8JpJiyMxk5JRegJ3W9tNDTPQfg7geSRoYuYmdHbzskxb2HRcgY7TZ",
-          "side": "SELL",
-          "asset": "COMMITD",
-          "qty": 1094098.176513,
-          "proceeds": 0.037924103,
-          "proceeds_asset": "SOL",
-          "timestamp": 1798422816
-        },
-        {
-          "signature": "5Tix2aTCgcMRdXoAkZKThsRSiiHmAz75wriXtzuT8V37gcnLDZN3mKWZPpjKAZjWQcqn5r8fPpsYGcQujyHwnocy",
-          "side": "SELL",
-          "asset": "7GABPUUYQDJYIQNUXHSX",
-          "qty": 1615215.732608,
-          "proceeds": 1.015174412,
-          "proceeds_asset": "SOL",
-          "timestamp": 1798423005
-        },
-        {
-          "signature": "53QiST97LgPCrv3y2Wrt6uChN4F3fKuCAtYQ1aQcs6DuLXakr5SuLt5i5xBPXNB8k9dTdyvfCipweih3yuKtxUn1",
-          "side": "BUY",
-          "asset": "7GABPUUYQDJYIQNUXHSX",
-          "qty": 1826315.792526,
-          "cost": 1.005616038,
-          "cost_asset": "SOL",
-          "timestamp": 1798423390
-        },
-        {
-          "signature": "a4ce1LyLJMJwgSpXWYhmdAtcTCS4fqQsKXZTB2a9gwfcuFcYaz7eHwhQy5iGxe2CdsWyE2hT791xV6TrCtrGwNd",
-          "side": "SELL",
-          "asset": "7GABPUUYQDJYIQNUXHSX",
-          "qty": 1799172.644365,
-          "proceeds": 1.675601752,
-          "proceeds_asset": "SOL",
-          "timestamp": 1798424436
-        },
-        {
-          "signature": "3MUUNTe6LmqNojo6kA9pwfp2pJ7vzDXDq8PGnGGjyAeqtbjGbgK12cGvTGwqut5nGDyRAhYJVAadjT2qu1mwCaNH",
-          "side": "BUY",
-          "asset": "7GABPUUYQDJYIQNUXHSX",
-          "qty": 2048654.755223,
-          "cost": 1.660340996,
-          "cost_asset": "SOL",
-          "timestamp": 1798424507
-        },
-        {
-          "signature": "3JUPN91wtrFhaH5fu6Lizz94oaPWfEBPpHt2BkoGUDWUFPSD9swhenqza7bB6wg5LZgcKtZEsVhG3e4ahs3r9Ay4",
-          "side": "BUY",
-          "asset": "7GABPUUYQDJYIQNUXHSX",
-          "qty": 1438948.680708,
-          "cost": 0.097420108,
-          "cost_asset": "SOL",
-          "timestamp": 1798437663
-        }
-      ],
-      "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
-      "discovery_score": 9.4,
-      "protocol_count": 1,
-      "program_activity": {
-        "Jupiter Swap": 1
-      }
-    },
-    {
-      "address": "5sk1rcXG9cJmdEvSa6Z2SwU8JehfvGVzN269yADA248v",
-      "research_score": 42.4,
-      "transactions_analyzed": 40,
-      "swap_count": 6,
+      "swap_count": 0,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -152,14 +61,14 @@
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Jupiter Swap": 1
+        "Raydium CPMM": 1
       }
     },
     {
-      "address": "3z5TD6B1ueH3dvF1XXreXukQX62iP2YssuAtfQoQaKU1",
-      "research_score": 40.8,
+      "address": "ursz96n2GSanntbtfcXsRWGFEk5YgZ2LFDaQjW9Gven",
+      "research_score": 40.0,
       "transactions_analyzed": 40,
-      "swap_count": 2,
+      "swap_count": 0,
       "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
@@ -173,15 +82,15 @@
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Jupiter Swap": 1
+        "Raydium CPMM": 1
       }
     },
     {
-      "address": "CwQwNohHXwD3nDrpRntL7SP8iVPS4WUezvgajWDUTiLY",
-      "research_score": 40.8,
+      "address": "G7CdR1pBHdwcVsBryXoEc73cC7mg12oef27c49ya54BC",
+      "research_score": 40.0,
       "transactions_analyzed": 40,
-      "swap_count": 2,
-      "buy_events": 1,
+      "swap_count": 0,
+      "buy_events": 0,
       "sell_events": 0,
       "realized_pnl_sol": 0.0,
       "closed_trades": 0,
@@ -189,22 +98,12 @@
       "losses": 0,
       "win_rate": null,
       "data_source": "Helius Enhanced Transactions",
-      "trades": [
-        {
-          "signature": "DKEX6V5JxrHNeFsE4pDWgY8MjVCbv76dzuY8YzcfXx7zJjJmV7hSjTserm4rEZeATVCVizYg2RRN1Aq1TMnzjFu",
-          "side": "BUY",
-          "asset": "ASBIPPUTVR3DF1NHFC6X",
-          "qty": 3431.459344,
-          "cost": 0.00675,
-          "cost_asset": "SOL",
-          "timestamp": 1798436987
-        }
-      ],
+      "trades": [],
       "note": "PnL is realized SOL PnL. Win rate includes successfully matched SOL/USDC/USDT closed trades.",
       "discovery_score": 9.4,
       "protocol_count": 1,
       "program_activity": {
-        "Jupiter Swap": 1
+        "Raydium CPMM": 1
       }
     }
   ]
